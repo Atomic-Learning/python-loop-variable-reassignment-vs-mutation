@@ -1,0 +1,21 @@
+{
+    "title": "Python: Loop Variable Reassignment vs In-Place Mutation",
+    "slug": "python-loop-variable-reassignment-vs-mutation",
+    "description": "Distinguishes assigning a new value to the loop variable from mutating the object referenced by that variable.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "python"
+    ],
+    "duration": 10,
+    "prerequisites": [
+        "python-for-loops-over-iterables",
+        "python-item-assignment",
+        "python-mutable-immutable-types"
+    ],
+    "related": [
+        "python-nested-collections",
+        "python-list-concatenation-shared-references"
+    ]
+}
